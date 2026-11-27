@@ -1,0 +1,24 @@
+{
+  "name": "node-mongodb-auth-dashboard",
+  "version": "1.0.0",
+  "description": "Simple user registration, login and protected dashboard using Node.js, Express and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "connect-mongo": "4.6.0",
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-session": "^1.18.1",
+    "helmet": "^8.0.0",
+    "mongoose": "6.13.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %> | Auth Dashboard</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">Auth Dashboard</a>
+    <nav>
+      <% if (typeof currentUser !== 'undefined' && currentUser) { %>
+        <a href="/dashboard">Dashboard</a>
+        <form class="inline-form" action="/logout" method="POST">
+          <button class="nav-button" type="submit">Logout</button>
+        </form>
+      <% } else { %>
+        <a href="/login">Login</a>
+        <a href="/register">Register</a>
+      <% } %>
+    </nav>
+  </header>
+  <main class="container">
+    <% if (message) { %>
+      <div class="alert <%= message.type %>"><%= message.text %></div>
+    <% } %>

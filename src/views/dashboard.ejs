@@ -1,0 +1,31 @@
+<%- include("partials/header", { title }) %>
+<section class="welcome">
+  <p class="eyebrow">OVERVIEW</p>
+  <h1>Welcome, <%= user.name %>!</h1>
+  <p class="muted">You have successfully logged in to your dashboard.</p>
+</section>
+
+<section class="dashboard-grid">
+  <article class="panel">
+    <div class="panel-icon">👤</div>
+    <p class="muted">Account name</p>
+    <h2><%= user.name %></h2>
+  </article>
+  <article class="panel">
+    <div class="panel-icon">✉️</div>
+    <p class="muted">Email address</p>
+    <h2 class="email-value"><%= user.email %></h2>
+  </article>
+  <article class="panel">
+    <div class="panel-icon">🔐</div>
+    <p class="muted">Account status</p>
+    <h2><span class="status">Authenticated</span></h2>
+  </article>
+</section>
+
+<section class="panel next-panel">
+  <h2>Dashboard</h2>
+  <p class="muted">This is a protected page. Only signed-in users can access it.</p>
+  <p>Next, you can extend this project with profile editing, password reset, user management and an admin role.</p>
+</section>
+<%- include("partials/footer") %>
